@@ -1,0 +1,6 @@
+video_dir: ./videos
+db_path: ./data/dashcam.db
+ffmpeg_path: ffmpeg
+http_addr: :8080
+scan_interval: 30s
+clip_duration: 60s
